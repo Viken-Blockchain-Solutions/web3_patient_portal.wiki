@@ -26,6 +26,7 @@ Welcome to the wiki for the web3_patient_portal, a project by Viken Blockchain S
 
 - [Videos](Videos)
 - [Documentation and Guides](Documentation-and-Guides)
+- [Tools](Tools)
 
 ### FAQs
 
