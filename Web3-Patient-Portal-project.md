@@ -1,4 +1,4 @@
-# Useful Links and Tools for Web3 Patient Portal
+
 
 Welcome to the resource hub for the Web3 Patient Portal project. This page is dedicated to providing you with useful links, tools, and resources that will assist you in understanding and contributing to the project.
 
