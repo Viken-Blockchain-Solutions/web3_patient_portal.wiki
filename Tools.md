@@ -3,6 +3,7 @@
 
 - [Dock Certs Platform](https://certs.dock.io/dashboard)
 - [Dock Certs Documentation](https://docs.api.dock.io/#the-dock-certs-api)
+- [Dock Certs - Swagger API](https://swagger.api.dock.io/#/)
 
 
 ## Polygon ID
