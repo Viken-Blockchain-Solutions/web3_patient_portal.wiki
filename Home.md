@@ -18,7 +18,7 @@ Welcome to the wiki for the web3_patient_portal, a project by Viken Blockchain S
 
 ### Project Architecture
 
-- [Folder Structure](/Folder-Structure)
+- [Folder Structure](wiki/Folder-Structure)
 - [Schemas](Schemas)
 - [Smart Contracts](Smart-Contracts)
 
